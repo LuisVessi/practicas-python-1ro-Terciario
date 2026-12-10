@@ -1,6 +1,6 @@
 # Registro y análisis de ventas (Indumentaria)
 
-Script en Python desarrollado como práctica de lógica y programación en el 1.º año de la Tecnicatura en Desarrollo de Software. Permite cargar ventas de indumentaria hasta ingresar importe `0` y mostrar un resumen con métricas clave.
+Script en Python desarrollado como práctica de lógica y programación en el 1º año de la Tecnicatura en Desarrollo de Software. Permite cargar ventas de indumentaria hasta ingresar importe `0` y mostrar un resumen con métricas clave.
 
 ## ¿Qué hace el programa?
 - Solicita el **importe** de cada venta (finaliza al ingresar `0`).
